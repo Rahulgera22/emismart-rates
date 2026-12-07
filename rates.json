@@ -1,0 +1,25 @@
+{
+  "updated": "07 Dec 2026",
+  "sample": false,
+  "home": [
+    {
+      "bank": "SBI",
+      "fee": "Up to 0.35%",
+      "note": "Salaried, floating rate",
+      "bands": [
+        { "min": 825, "rate": 7.50 },
+        { "min": 780, "rate": 7.75 },
+        { "min": 750, "rate": 7.85 }
+      ]
+    },
+    {
+      "bank": "Bank of Baroda",
+      "fee": "Check with bank",
+      "note": "Salaried, floating rate",
+      "minScore": 701,
+      "range": [7.40, 9.15]
+    }
+  ],
+  "personal": [],
+  "car": []
+}
