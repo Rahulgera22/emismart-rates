@@ -2,55 +2,66 @@
   "updated": "07 Dec 2026",
   "sample": false,
   "home": [
-    {
-      "bank": "SBI",
-      "fee": "Up to 0.35%",
-      "note": "Salaried, floating rate",
-      "bands": [
-        { "min": 825, "rate": 7.50 },
-        { "min": 780, "rate": 7.75 },
-        { "min": 750, "rate": 7.85 }
-      ],
-      "src": "https://sbi.co.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/home-loans-interest-rates-current"
-    },
-    {
-      "bank": "Bank of Baroda",
-      "fee": "Check with bank",
-      "note": "Salaried, floating rate",
-      "minScore": 701,
-      "range": [7.40, 9.15],
-      "src": "https://bankofbaroda.bank.in/Interest-Rate-And-Service-Charges/Retail-Loans-Interest-Rates"
-    },
-    {
-      "bank": "Punjab National Bank",
-      "fee": "Check with bank",
-      "note": "Salaried, offer till 31 Dec 2026",
+    { "bank": "SBI", "fee": "Up to 0.35%", "note": "Salaried, floating rate",
+      "bands": [ { "min": 825, "rate": 7.50 }, { "min": 780, "rate": 7.75 }, { "min": 750, "rate": 7.85 } ],
+      "src": "https://www.paisabazaar.com/sbi-bank/home-loan-interest-rate/" },
+    { "bank": "Bank of Baroda", "fee": "Check with bank", "note": "Salaried, floating rate",
+      "minScore": 701, "range": [7.40, 9.15],
+      "src": "https://bankofbaroda.bank.in/Interest-Rate-And-Service-Charges/Retail-Loans-Interest-Rates" },
+    { "bank": "Punjab National Bank", "fee": "Check with bank", "note": "Salaried, offer till 31 Dec 2026",
       "range": [7.45, 9.75],
-      "src": "https://pnb.bank.in/Retail-Advances-interst-rate-on-advances-linked-to-mclr.html"
-    },
-    {
-      "bank": "Union Bank of India",
-      "fee": "Up to 0.50%",
-      "note": "Floating rate",
-      "minScore": 600,
-      "range": [7.15, 9.35],
-      "src": "https://unionbankofindia.bank.in/pdf/retail_roi.pdf"
-    },
-    {
-      "bank": "Canara Bank",
-      "fee": "Up to 1%",
-      "note": "Floating rate",
+      "src": "https://pnb.bank.in/Retail-Advances-interst-rate-on-advances-linked-to-mclr.html" },
+    { "bank": "Union Bank of India", "fee": "Up to 0.50%", "note": "Floating rate",
+      "minScore": 600, "range": [7.15, 9.35],
+      "src": "https://bb.bankbazaar.com/union-bank-home-loan.html" },
+    { "bank": "Canara Bank", "fee": "Up to 1%", "note": "Floating rate",
       "range": [7.15, 10.00],
-      "src": "https://canarabank.bank.in"
-    },
-    {
-      "bank": "HDFC Bank",
-      "fee": "Check with bank",
-      "note": "Floating rate",
+      "src": "https://www.urbanmoney.com/home-loan/canara-bank/interest-rate" },
+    { "bank": "HDFC Bank", "fee": "Check with bank", "note": "Floating rate",
       "range": [7.75, 13.20],
-      "src": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates"
-    }
+      "src": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates" }
   ],
-  "personal": [],
-  "car": []
+  "personal": [
+    { "bank": "SBI", "fee": "Up to 1.5%", "note": "Fixed rate, salaried",
+      "minScore": 650, "range": [10.00, 15.00],
+      "src": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/personal-loans-schemes" },
+    { "bank": "HDFC Bank", "fee": "Up to ₹6,500 + GST", "note": "Fixed rate",
+      "range": [9.99, 24.00],
+      "src": "https://theprint.in/brandit/which-lenders-in-india-offer-the-best-interest-rates-for-personal-loans/3014012/" },
+    { "bank": "ICICI Bank", "fee": "Up to 2%", "note": "Fixed rate",
+      "range": [9.99, 16.50],
+      "src": "https://theprint.in/brandit/which-lenders-in-india-offer-the-best-interest-rates-for-personal-loans/3014012/" },
+    { "bank": "Axis Bank", "fee": "Up to 2%", "note": "Fixed rate",
+      "range": [9.99, 22.00],
+      "src": "https://theprint.in/brandit/which-lenders-in-india-offer-the-best-interest-rates-for-personal-loans/3014012/" },
+    { "bank": "Kotak Mahindra Bank", "fee": "Check with bank", "note": "Fixed rate",
+      "range": [10.99, 16.99],
+      "src": "https://www.bankbazaar.com/personal-loan" },
+    { "bank": "Bank of Baroda", "fee": "Check with bank", "note": "Depends on credit profile",
+      "range": [10.15, 18.00],
+      "src": "https://www.paisabazaar.com/bank-of-baroda/personal-loan/covid-19-loan" }
+  ],
+  "car": [
+    { "bank": "SBI", "fee": "Check with bank", "note": "New car, 3-5 yrs, fixed rate",
+      "bands": [ { "min": 800, "rate": 8.55 }, { "min": 775, "rate": 8.70 }, { "min": 757, "rate": 8.80 }, { "min": 650, "rate": 9.50 } ],
+      "src": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/auto-loans" },
+    { "bank": "Canara Bank", "fee": "Check with bank", "note": "Starting rate, new car",
+      "range": [7.50, null],
+      "src": "https://bankbazaar.com/car-loan-interest-rate.html" },
+    { "bank": "Union Bank of India", "fee": "Check with bank", "note": "New car",
+      "range": [7.40, 9.45],
+      "src": "https://www.business-standard.com/finance/personal-finance/car-loan-rates-in-mid-jan-2026-start-at-7-35-emis-from-rs-9-983-126011500607_1.html" },
+    { "bank": "Punjab National Bank", "fee": "Check with bank", "note": "Starting rate, floating",
+      "range": [7.60, null],
+      "src": "https://ndtv.bankbazaar.com/car-loan-interest-rate.html" },
+    { "bank": "Bank of Baroda", "fee": "Check with bank", "note": "Starting rate, floating",
+      "range": [7.60, null],
+      "src": "https://ndtv.bankbazaar.com/car-loan-interest-rate.html" },
+    { "bank": "HDFC Bank", "fee": "Check with bank", "note": "Starting rate",
+      "range": [8.15, null],
+      "src": "https://bankbazaar.com/car-loan-interest-rate.html" },
+    { "bank": "ICICI Bank", "fee": "Check with bank", "note": "Starting rate",
+      "range": [8.35, null],
+      "src": "https://bankbazaar.com/car-loan-interest-rate.html" }
+  ]
 }
