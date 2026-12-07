@@ -10,14 +10,45 @@
         { "min": 825, "rate": 7.50 },
         { "min": 780, "rate": 7.75 },
         { "min": 750, "rate": 7.85 }
-      ]
+      ],
+      "src": "https://sbi.co.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/home-loans-interest-rates-current"
     },
     {
       "bank": "Bank of Baroda",
       "fee": "Check with bank",
       "note": "Salaried, floating rate",
       "minScore": 701,
-      "range": [7.40, 9.15]
+      "range": [7.40, 9.15],
+      "src": "https://bankofbaroda.bank.in/Interest-Rate-And-Service-Charges/Retail-Loans-Interest-Rates"
+    },
+    {
+      "bank": "Punjab National Bank",
+      "fee": "Check with bank",
+      "note": "Salaried, offer till 31 Dec 2026",
+      "range": [7.45, 9.75],
+      "src": "https://pnb.bank.in/Retail-Advances-interst-rate-on-advances-linked-to-mclr.html"
+    },
+    {
+      "bank": "Union Bank of India",
+      "fee": "Up to 0.50%",
+      "note": "Floating rate",
+      "minScore": 600,
+      "range": [7.15, 9.35],
+      "src": "https://unionbankofindia.bank.in/pdf/retail_roi.pdf"
+    },
+    {
+      "bank": "Canara Bank",
+      "fee": "Up to 1%",
+      "note": "Floating rate",
+      "range": [7.15, 10.00],
+      "src": "https://canarabank.bank.in"
+    },
+    {
+      "bank": "HDFC Bank",
+      "fee": "Check with bank",
+      "note": "Floating rate",
+      "range": [7.75, 13.20],
+      "src": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates"
     }
   ],
   "personal": [],
